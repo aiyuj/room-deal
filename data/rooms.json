@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-20",
+ "collectedAt": "2026-12-21",
  "presets": [
   {
    "id": "xmas-eve",
@@ -66,8 +66,8 @@
     {
      "name": "토요코인 서울영등포",
      "rating": 4.5,
-     "reviews": 1726,
-     "priceKRW": 147889,
+     "reviews": 1729,
+     "priceKRW": 117946,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/C2od/Y3ETb7Fxaj.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1485138"
@@ -82,6 +82,15 @@
      "url": "https://accommodation.myrealtrip.com/union/products/2729844"
     },
     {
+     "name": "로얄스퀘어호텔서울",
+     "rating": 4.4,
+     "reviews": 1028,
+     "priceKRW": 166486,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/06/yZda/9gTZ27IbhW.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1293611"
+    },
+    {
      "name": "호텔 스카이파크 킹스타운 동대문점",
      "rating": 4.5,
      "reviews": 1404,
@@ -89,15 +98,6 @@
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/05/19/rBDw/A72gN37AKj.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/2681562"
-    },
-    {
-     "name": "로얄스퀘어호텔서울",
-     "rating": 4.4,
-     "reviews": 1027,
-     "priceKRW": 193312,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/06/yZda/9gTZ27IbhW.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1293611"
     },
     {
      "name": "롯데시티호텔 구로",
@@ -120,7 +120,7 @@
     {
      "name": "호텔 페토 삼성점",
      "rating": 4.4,
-     "reviews": 1012,
+     "reviews": 1014,
      "priceKRW": 234776,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/12/12/xsJb/a8zP91YsJ3.jpg?width=720",
@@ -129,43 +129,43 @@
     {
      "name": "롯데시티호텔 김포공항",
      "rating": 4.6,
-     "reviews": 2323,
+     "reviews": 2326,
      "priceKRW": 247633,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/08/03/FQwg/Z2lJAEcUko.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/2680706"
     }
    ],
-   "scanned": 28
+   "scanned": 27
   },
   "xmas-eve:busan": {
    "picked": [
     {
      "name": "더 웨스턴 부산 호텔 바이 스테이네오",
      "rating": 4.2,
-     "reviews": 74,
+     "reviews": 75,
      "priceKRW": 67803,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/08/29/HIaV/JmcTXZ1VQW.png?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/4838322"
     },
     {
-     "name": "부산 명지 씨엘오션호텔",
-     "rating": 4.5,
-     "reviews": 138,
-     "priceKRW": 78688,
+     "name": "호텔 공감공간 부산역점",
+     "rating": 4.3,
+     "reviews": 82,
+     "priceKRW": 76294,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/07/31/Tebe/20GDa7Wxgh.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/4580688"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/xAIF/HisHMfEVLU.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1293302"
     },
     {
-     "name": "MGM 호텔 부산",
-     "rating": 4.2,
-     "reviews": 73,
-     "priceKRW": 85455,
-     "freeCancel": false,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/vv69/3DSgwbTOKq.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1278419"
+     "name": "헤르몬 호텔 강서",
+     "rating": 4.7,
+     "reviews": 126,
+     "priceKRW": 78919,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/IepU/z6hyJpWEfg.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1511924"
     },
     {
      "name": "호텔 프리마",
@@ -177,13 +177,13 @@
      "url": "https://accommodation.myrealtrip.com/union/products/4603017"
     },
     {
-     "name": "JB 디자인 호텔 해운대",
-     "rating": 4.3,
-     "reviews": 554,
-     "priceKRW": 106128,
+     "name": "부산역 시티호텔",
+     "rating": 4.4,
+     "reviews": 363,
+     "priceKRW": 102868,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/Zny0/QpwXqK3FbP.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1219701"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/Smdw/RfIZxNHGHc.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1606709"
     },
     {
      "name": "크라운 하버 호텔 부산",
@@ -195,25 +195,25 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1223788"
     },
     {
-     "name": "더블유 레지던스 호텔 센텀시티",
-     "rating": 4.2,
-     "reviews": 158,
-     "priceKRW": 112388,
+     "name": "노스하버호텔",
+     "rating": 4.1,
+     "reviews": 102,
+     "priceKRW": 112728,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/02/17/UgVH/Qr6BBrUQU4.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/3923514"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/07/31/czYv/2bdremFOmq.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/2832885"
     },
     {
-     "name": "호텔티티 구포",
-     "rating": 4.4,
-     "reviews": 164,
-     "priceKRW": 121083,
+     "name": "호텔 아몬드 부산역",
+     "rating": 4.2,
+     "reviews": 539,
+     "priceKRW": 125878,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/jfrN/I02xl6Dgz8.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1644076"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/XOdd/1WM05wWDn9.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1236156"
     }
    ],
-   "scanned": 27
+   "scanned": 26
   },
   "xmas-eve:jeju": {
    "picked": [
@@ -236,20 +236,20 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1538854"
     },
     {
-     "name": "케니 스테이 제주 서귀포 - 호텔 케니",
-     "rating": 4.2,
-     "reviews": 685,
-     "priceKRW": 37765,
+     "name": "신신호텔 제주공항",
+     "rating": 4,
+     "reviews": 468,
+     "priceKRW": 45001,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/26/reJR/YprLMxlUDB.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1341580"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/mMwL/e5sQHG2agi.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1426076"
     },
     {
      "name": "로긴 호텔",
      "rating": 4.4,
      "reviews": 238,
      "priceKRW": 48740,
-     "freeCancel": true,
+     "freeCancel": false,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/06/21/MNZn/0c10TKL3Eg.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1230629"
     },
@@ -263,34 +263,34 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1195367"
     },
     {
-     "name": "제주 노블레스 관광 호텔",
+     "name": "뉴제주호텔",
      "rating": 4.1,
-     "reviews": 656,
-     "priceKRW": 54091,
+     "reviews": 101,
+     "priceKRW": 54546,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/jLum/vi9v5DJ6kd.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1316082"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/3QZw/UFz0YojohA.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1590200"
     },
     {
-     "name": "티라호텔",
-     "rating": 4.5,
-     "reviews": 67,
-     "priceKRW": 54912,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/eSWq/EBDBEN9H0g.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1300330"
-    },
-    {
-     "name": "호텔 골든데이지 서귀포오션",
+     "name": "산방산호텔",
      "rating": 4.3,
-     "reviews": 531,
-     "priceKRW": 56145,
+     "reviews": 90,
+     "priceKRW": 68928,
      "freeCancel": false,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/01/26/o7JV/kv1oYUHLXC.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2775404"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/j0iZ/uDsu2BIkSH.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1602144"
+    },
+    {
+     "name": "샐리스 제주 호텔",
+     "rating": 4.2,
+     "reviews": 369,
+     "priceKRW": 71782,
+     "freeCancel": false,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/05/22/TACO/ncIMQyedKL.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/3138197"
     }
    ],
-   "scanned": 26
+   "scanned": 28
   },
   "xmas-eve:gangneung": {
    "picked": [
@@ -306,8 +306,8 @@
     {
      "name": "SL호텔 강릉",
      "rating": 4,
-     "reviews": 695,
-     "priceKRW": 99579,
+     "reviews": 696,
+     "priceKRW": 87993,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/24/yX9l/IvQepqQtNx.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/5889849"
@@ -316,7 +316,7 @@
      "name": "호텔위더스 정동진",
      "rating": 4.3,
      "reviews": 170,
-     "priceKRW": 110412,
+     "priceKRW": 102829,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/13/ek0S/Ad0wElg6J2.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/7304635"
@@ -326,7 +326,7 @@
      "rating": 4.5,
      "reviews": 650,
      "priceKRW": 120910,
-     "freeCancel": true,
+     "freeCancel": false,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/meY7/eRTcrm805i.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1320988"
     },
@@ -334,7 +334,7 @@
      "name": "강릉 컨피네스 오션 스위트 호텔",
      "rating": 4.5,
      "reviews": 535,
-     "priceKRW": 167813,
+     "priceKRW": 169663,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/07/20/Obw0/vyqZuGPTGj.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/2706906"
@@ -342,8 +342,8 @@
     {
      "name": "호텔 탑스텐 강릉",
      "rating": 4.3,
-     "reviews": 1159,
-     "priceKRW": 262918,
+     "reviews": 1160,
+     "priceKRW": 172728,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/03/04/1spP/r6vhOhmY6G.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/4249417"
@@ -352,7 +352,7 @@
      "name": "정동진 썬크루즈",
      "rating": 4.3,
      "reviews": 1083,
-     "priceKRW": 263069,
+     "priceKRW": 250000,
      "freeCancel": false,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/Ld0x/IjWIPglohS.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/4058021"
@@ -360,14 +360,14 @@
     {
      "name": "세인트존스호텔",
      "rating": 4.3,
-     "reviews": 2052,
+     "reviews": 2054,
      "priceKRW": 280000,
      "freeCancel": false,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/27/PjYO/nKLW5B5lig.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/2705858"
     }
    ],
-   "scanned": 27
+   "scanned": 26
   },
   "xmas-eve:sokcho": {
    "picked": [
@@ -393,7 +393,7 @@
      "name": "어반스테이 속초해변AB",
      "rating": 4.2,
      "reviews": 59,
-     "priceKRW": 69582,
+     "priceKRW": 69437,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/16/VBcj/o6SKZTrCcE.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/7264093"
@@ -408,6 +408,15 @@
      "url": "https://accommodation.myrealtrip.com/union/products/3183813"
     },
     {
+     "name": "호텔더블루테라",
+     "rating": 4.1,
+     "reviews": 267,
+     "priceKRW": 76364,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/h7iU/oYoV4kmQIa.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1573292"
+    },
+    {
      "name": "씨크루즈호텔",
      "rating": 4.5,
      "reviews": 1121,
@@ -417,34 +426,25 @@
      "url": "https://accommodation.myrealtrip.com/union/products/7097824"
     },
     {
-     "name": "호텔더블루테라",
-     "rating": 4.1,
-     "reviews": 267,
-     "priceKRW": 90910,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/h7iU/oYoV4kmQIa.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1573292"
-    },
-    {
      "name": "어반스테이 속초해변C",
      "rating": 4.5,
      "reviews": 142,
-     "priceKRW": 96188,
+     "priceKRW": 87100,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/12/03/HTQR/ZMBgDIgNTr.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/7523072"
     },
     {
-     "name": "속초아이파크스위트호텔 앤 리조트",
-     "rating": 4,
-     "reviews": 1151,
-     "priceKRW": 101758,
-     "freeCancel": false,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/07/22/dj2U/pCFplU7c90.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2682024"
+     "name": "어반스테이 속초 등대해변",
+     "rating": 4.2,
+     "reviews": 123,
+     "priceKRW": 107785,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/16/6Nfv/PY5pNieNGe.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/7225770"
     }
    ],
-   "scanned": 26
+   "scanned": 29
   },
   "xmas-eve:gyeongju": {
    "picked": [
@@ -467,13 +467,13 @@
      "url": "https://accommodation.myrealtrip.com/union/products/3595662"
     },
     {
-     "name": "호텔 오푸스",
-     "rating": 4.3,
-     "reviews": 57,
-     "priceKRW": 120719,
+     "name": "에이치에비뉴호텔 경주",
+     "rating": 4.2,
+     "reviews": 59,
+     "priceKRW": 127273,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/3SWK/O7Bf4oxzVD.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/4730610"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/vl0Q/YHOdTkkyLt.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/3595735"
     },
     {
      "name": "더 케이 호텔 경주",
@@ -498,7 +498,7 @@
      "rating": 4.4,
      "reviews": 411,
      "priceKRW": 147999,
-     "freeCancel": true,
+     "freeCancel": false,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/12/17/TFCH/fGkIXEBfhg.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1620734"
     },
@@ -521,7 +521,7 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1181561"
     }
    ],
-   "scanned": 28
+   "scanned": 29
   },
   "xmas-eve:yeosu": {
    "picked": [
@@ -533,6 +533,15 @@
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/nx5o/wM63Gsv2Wo.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1233574"
+    },
+    {
+     "name": "웨스트인호텔",
+     "rating": 4.3,
+     "reviews": 227,
+     "priceKRW": 56230,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/KFNU/WVPyCTGhP6.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1497761"
     },
     {
      "name": "폴로니아 호스텔&게스트하우스",
@@ -548,9 +557,27 @@
      "rating": 4.2,
      "reviews": 67,
      "priceKRW": 87230,
-     "freeCancel": true,
+     "freeCancel": false,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/VnyQ/D9bo55tYkf.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1292857"
+    },
+    {
+     "name": "베이원 파크",
+     "rating": 4.2,
+     "reviews": 134,
+     "priceKRW": 90000,
+     "freeCancel": false,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/B0im/Ca4SQMsbab.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1564165"
+    },
+    {
+     "name": "호텔 헤이븐",
+     "rating": 4.4,
+     "reviews": 1064,
+     "priceKRW": 97647,
+     "freeCancel": false,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/02/11/eeev/ZJoD0WBTsY.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/5728533"
     },
     {
      "name": "키웨스트 리조트",
@@ -562,43 +589,16 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1478123"
     },
     {
-     "name": "호텔 헤이븐",
-     "rating": 4.4,
-     "reviews": 1063,
-     "priceKRW": 104998,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/02/11/eeev/ZJoD0WBTsY.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/5728533"
-    },
-    {
      "name": "여수 오션힐 호텔",
      "rating": 4.6,
-     "reviews": 224,
-     "priceKRW": 105771,
+     "reviews": 226,
+     "priceKRW": 111150,
      "freeCancel": false,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/08/02/vppY/psuSNQSaPR.png?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/5709890"
-    },
-    {
-     "name": "여수 퍼스트시티호텔",
-     "rating": 4.6,
-     "reviews": 120,
-     "priceKRW": 124769,
-     "freeCancel": false,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/07/31/qEQt/1MHDNClATG.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/4580705"
-    },
-    {
-     "name": "유탑 마리나 호텔 & 리조트",
-     "rating": 4.3,
-     "reviews": 1106,
-     "priceKRW": 127409,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/12/14/wznS/tGq7exhYWm.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1443382"
     }
    ],
-   "scanned": 27
+   "scanned": 28
   },
   "xmas-eve:incheon": {
    "picked": [
@@ -624,28 +624,28 @@
      "name": "그랑블루 호텔 앤 레지던스",
      "rating": 4.4,
      "reviews": 160,
-     "priceKRW": 80884,
+     "priceKRW": 79604,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/pbpL/YQUs5FwIIF.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/3578318"
     },
     {
-     "name": "소마호텔",
-     "rating": 4.2,
-     "reviews": 51,
-     "priceKRW": 81819,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/TJMW/b4wK05ARHC.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1266761"
-    },
-    {
      "name": "호텔시애틀 인천공항점",
      "rating": 4.2,
-     "reviews": 819,
+     "reviews": 820,
      "priceKRW": 93722,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/9mmK/yuIumiImu9.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1161796"
+    },
+    {
+     "name": "오션 솔레뷰 호텔",
+     "rating": 4.2,
+     "reviews": 428,
+     "priceKRW": 96573,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/12/ERZf/NQD5xInyj4.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1539671"
     },
     {
      "name": "인천스테이호텔",
@@ -657,6 +657,15 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1274511"
     },
     {
+     "name": "하버파크 호텔",
+     "rating": 4.3,
+     "reviews": 1012,
+     "priceKRW": 110591,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/06/24/2Gys/1OFaz4W07K.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1176429"
+    },
+    {
      "name": "인천 리베라베리움 호텔",
      "rating": 4.1,
      "reviews": 108,
@@ -664,15 +673,6 @@
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/27/UgYj/71IX7tcJIK.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1597748"
-    },
-    {
-     "name": "하버파크 호텔",
-     "rating": 4.3,
-     "reviews": 1012,
-     "priceKRW": 120146,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/06/24/2Gys/1OFaz4W07K.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1176429"
     }
    ],
    "scanned": 29
@@ -682,8 +682,8 @@
     {
      "name": "토요코인 서울영등포",
      "rating": 4.5,
-     "reviews": 1726,
-     "priceKRW": 129307,
+     "reviews": 1729,
+     "priceKRW": 147385,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/C2od/Y3ETb7Fxaj.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1485138"
@@ -691,7 +691,7 @@
     {
      "name": "로얄스퀘어호텔서울",
      "rating": 4.4,
-     "reviews": 1027,
+     "reviews": 1028,
      "priceKRW": 199205,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/06/yZda/9gTZ27IbhW.jpg?width=720",
@@ -701,7 +701,7 @@
      "name": "더 리센츠 동대문 호텔",
      "rating": 4.2,
      "reviews": 581,
-     "priceKRW": 215534,
+     "priceKRW": 224581,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2023/12/27/pLCC/6Vre6hdpOs.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/2729844"
@@ -710,7 +710,7 @@
      "name": "롯데시티호텔 구로",
      "rating": 4.6,
      "reviews": 1465,
-     "priceKRW": 255920,
+     "priceKRW": 253020,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/08/02/JImU/BlxcWgyPie.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/2680717"
@@ -727,7 +727,7 @@
     {
      "name": "호텔 페토 삼성점",
      "rating": 4.4,
-     "reviews": 1012,
+     "reviews": 1014,
      "priceKRW": 290000,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/12/12/xsJb/a8zP91YsJ3.jpg?width=720",
@@ -736,26 +736,35 @@
     {
      "name": "롯데시티호텔 김포공항",
      "rating": 4.6,
-     "reviews": 2323,
-     "priceKRW": 300180,
+     "reviews": 2326,
+     "priceKRW": 302662,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/08/03/FQwg/Z2lJAEcUko.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/2680706"
     },
     {
-     "name": "호텔 인 나인 강남",
-     "rating": 4.3,
-     "reviews": 1014,
-     "priceKRW": 313069,
+     "name": "글래드 강남 코엑스 센터",
+     "rating": 4.4,
+     "reviews": 1073,
+     "priceKRW": 304847,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/27/NSqq/jo9hhwWPUG.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2799801"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/08/02/1KoX/9Rm9M4vnJb.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/2680742"
     }
    ],
    "scanned": 25
   },
   "xmas:busan": {
    "picked": [
+    {
+     "name": "부산 명지 씨엘오션호텔",
+     "rating": 4.5,
+     "reviews": 138,
+     "priceKRW": 78669,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/07/31/Tebe/20GDa7Wxgh.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/4580688"
+    },
     {
      "name": "헤르몬 호텔 강서",
      "rating": 4.7,
@@ -766,13 +775,13 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1511924"
     },
     {
-     "name": "아르반 시티 호텔",
-     "rating": 4.5,
-     "reviews": 374,
-     "priceKRW": 94404,
+     "name": "그리핀베이호텔",
+     "rating": 4,
+     "reviews": 417,
+     "priceKRW": 117811,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/vL5V/hmAQTTDnWm.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1290791"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/12/MmMQ/YAdSZyyMaS.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1589759"
     },
     {
      "name": "호텔 프리마",
@@ -784,40 +793,31 @@
      "url": "https://accommodation.myrealtrip.com/union/products/4603017"
     },
     {
-     "name": "MGM 호텔 부산",
-     "rating": 4.2,
-     "reviews": 73,
-     "priceKRW": 147273,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/vv69/3DSgwbTOKq.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1278419"
-    },
-    {
-     "name": "JB 디자인 호텔 해운대",
-     "rating": 4.3,
-     "reviews": 554,
-     "priceKRW": 219836,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/Zny0/QpwXqK3FbP.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1219701"
-    },
-    {
-     "name": "하운드호텔 부산역",
-     "rating": 4.6,
-     "reviews": 716,
-     "priceKRW": 222197,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/23/w3mb/rBOFYURqFo.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2680446"
-    },
-    {
      "name": "센텀 프리미어 호텔",
      "rating": 4.3,
      "reviews": 428,
-     "priceKRW": 238634,
+     "priceKRW": 190190,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/5wPx/LBIJ4bSsuM.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/3577664"
+    },
+    {
+     "name": "크라운 하버 호텔 부산",
+     "rating": 4.3,
+     "reviews": 1043,
+     "priceKRW": 196954,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/12/10/1oQ2/tFBpT5Nm1P.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1223788"
+    },
+    {
+     "name": "호텔티티 구포",
+     "rating": 4.4,
+     "reviews": 164,
+     "priceKRW": 202769,
+     "freeCancel": false,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/jfrN/I02xl6Dgz8.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1644076"
     },
     {
      "name": "베니키아 호텔 해운대",
@@ -829,7 +829,7 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1249635"
     }
    ],
-   "scanned": 22
+   "scanned": 20
   },
   "xmas:jeju": {
    "picked": [
@@ -843,19 +843,10 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1316697"
     },
     {
-     "name": "갤러리 호텔 비앤비",
-     "rating": 4,
-     "reviews": 164,
-     "priceKRW": 35455,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/441X/cbuV3LoqZv.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1291469"
-    },
-    {
      "name": "제주호텔더엠",
      "rating": 4.2,
      "reviews": 877,
-     "priceKRW": 40677,
+     "priceKRW": 40453,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/V53V/0jgwp4nn3z.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1538854"
@@ -870,15 +861,6 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1426076"
     },
     {
-     "name": "그랜드메르 호텔 서귀포 오션",
-     "rating": 4.2,
-     "reviews": 678,
-     "priceKRW": 48305,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/03/12/fVL6/gIlHrb2kfr.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2849231"
-    },
-    {
      "name": "로긴 호텔",
      "rating": 4.4,
      "reviews": 238,
@@ -888,25 +870,43 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1230629"
     },
     {
-     "name": "담모라 호텔 앤 리조트",
-     "rating": 4.3,
-     "reviews": 198,
-     "priceKRW": 48619,
+     "name": "뉴제주호텔",
+     "rating": 4.1,
+     "reviews": 101,
+     "priceKRW": 54546,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2023/11/01/TXye/YO7mHH7md2.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2680700"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/3QZw/UFz0YojohA.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1590200"
     },
     {
-     "name": "오드리 인 제주",
-     "rating": 4.3,
-     "reviews": 154,
-     "priceKRW": 53628,
+     "name": "라온 호텔 & 리조트",
+     "rating": 4,
+     "reviews": 360,
+     "priceKRW": 70421,
+     "freeCancel": false,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/aYUi/zIltTrj0fB.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1195367"
+    },
+    {
+     "name": "제주팔레스관광호텔",
+     "rating": 4,
+     "reviews": 413,
+     "priceKRW": 72728,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/11/12/BEDx/u7N2biZSC7.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1288399"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/cByn/iebPXpWQkW.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1235385"
+    },
+    {
+     "name": "샐리스 제주 호텔",
+     "rating": 4.2,
+     "reviews": 369,
+     "priceKRW": 75010,
+     "freeCancel": false,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/05/22/TACO/ncIMQyedKL.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/3138197"
     }
    ],
-   "scanned": 27
+   "scanned": 28
   },
   "xmas:gangneung": {
    "picked": [
@@ -920,15 +920,6 @@
      "url": "https://accommodation.myrealtrip.com/union/products/4580683"
     },
     {
-     "name": "호텔위더스 정동진",
-     "rating": 4.3,
-     "reviews": 170,
-     "priceKRW": 208062,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/13/ek0S/Ad0wElg6J2.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/7304635"
-    },
-    {
      "name": "더 홍씨호텔 강릉",
      "rating": 4.5,
      "reviews": 650,
@@ -938,28 +929,28 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1320988"
     },
     {
+     "name": "호텔위더스 정동진",
+     "rating": 4.3,
+     "reviews": 170,
+     "priceKRW": 216518,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/13/ek0S/Ad0wElg6J2.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/7304635"
+    },
+    {
      "name": "SL호텔 강릉",
      "rating": 4,
-     "reviews": 695,
+     "reviews": 696,
      "priceKRW": 228966,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/24/yX9l/IvQepqQtNx.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/5889849"
     },
     {
-     "name": "호텔 탑스텐 강릉",
-     "rating": 4.3,
-     "reviews": 1159,
-     "priceKRW": 255609,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/03/04/1spP/r6vhOhmY6G.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/4249417"
-    },
-    {
      "name": "강릉 컨피네스 오션 스위트 호텔",
      "rating": 4.5,
      "reviews": 535,
-     "priceKRW": 378000,
+     "priceKRW": 326977,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/07/20/Obw0/vyqZuGPTGj.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/2706906"
@@ -967,7 +958,7 @@
     {
      "name": "세인트존스호텔",
      "rating": 4.3,
-     "reviews": 2052,
+     "reviews": 2054,
      "priceKRW": 490000,
      "freeCancel": false,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/27/PjYO/nKLW5B5lig.jpg?width=720",
@@ -976,35 +967,26 @@
     {
      "name": "★최저가보장★ 스카이베이호텔 경포",
      "rating": 4.4,
-     "reviews": 1604,
+     "reviews": 1606,
      "priceKRW": 550000,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/22/ig1R/b39QV1kkEh.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/7452845"
+    },
+    {
+     "name": "신라모노그램 강릉 레지던스",
+     "rating": 4.7,
+     "reviews": 712,
+     "priceKRW": 620000,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/01/15/4hpL/gNt4KKgyWF.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/5569868"
     }
    ],
-   "scanned": 17
+   "scanned": 16
   },
   "xmas:sokcho": {
    "picked": [
-    {
-     "name": "스파 펜션 바쏘",
-     "rating": 4.1,
-     "reviews": 57,
-     "priceKRW": 117169,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/JvRK/g1Ygdi0Jk7.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1233494"
-    },
-    {
-     "name": "호텔 아마란스",
-     "rating": 4.5,
-     "reviews": 400,
-     "priceKRW": 145455,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/dPKc/DZ8hvpCsTm.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1194040"
-    },
     {
      "name": "속초 마리 비스타 호텔",
      "rating": 4.4,
@@ -1015,40 +997,22 @@
      "url": "https://accommodation.myrealtrip.com/union/products/7509836"
     },
     {
-     "name": "호텔더블루테라",
-     "rating": 4.1,
-     "reviews": 267,
-     "priceKRW": 156649,
+     "name": "호텔 아마란스",
+     "rating": 4.5,
+     "reviews": 400,
+     "priceKRW": 154546,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/h7iU/oYoV4kmQIa.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1573292"
-    },
-    {
-     "name": "호텔 해든",
-     "rating": 4.6,
-     "reviews": 79,
-     "priceKRW": 181819,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/14/C7LV/OrnMu2j052.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/3183813"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/dPKc/DZ8hvpCsTm.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1194040"
     },
     {
      "name": "씨크루즈호텔",
      "rating": 4.5,
      "reviews": 1121,
-     "priceKRW": 186025,
+     "priceKRW": 197976,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/10/kCVD/HQBRp1EhaZ.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/7097824"
-    },
-    {
-     "name": "어반스테이 속초 등대해변",
-     "rating": 4.2,
-     "reviews": 123,
-     "priceKRW": 208673,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/16/6Nfv/PY5pNieNGe.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/7225770"
     },
     {
      "name": "어반스테이 속초해변AB",
@@ -1058,9 +1022,45 @@
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/16/VBcj/o6SKZTrCcE.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/7264093"
+    },
+    {
+     "name": "속초아이파크스위트호텔 앤 리조트",
+     "rating": 4,
+     "reviews": 1153,
+     "priceKRW": 220613,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/07/22/dj2U/pCFplU7c90.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/2682024"
+    },
+    {
+     "name": "썬라이즈 호텔",
+     "rating": 4.1,
+     "reviews": 1071,
+     "priceKRW": 245455,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/01/09/x7Eq/raTbmjxMsa.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/2681581"
+    },
+    {
+     "name": "호텔더블루테라",
+     "rating": 4.1,
+     "reviews": 267,
+     "priceKRW": 318182,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/h7iU/oYoV4kmQIa.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1573292"
+    },
+    {
+     "name": "체스터톤스 속초",
+     "rating": 4.4,
+     "reviews": 1036,
+     "priceKRW": 342149,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/14/3Kdm/Wm6ajYfpWZ.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/2703972"
     }
    ],
-   "scanned": 26
+   "scanned": 25
   },
   "xmas:gyeongju": {
    "picked": [
@@ -1074,13 +1074,13 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1259383"
     },
     {
-     "name": "호텔 오푸스",
-     "rating": 4.3,
-     "reviews": 57,
-     "priceKRW": 162728,
+     "name": "에이치에비뉴호텔 경주",
+     "rating": 4.2,
+     "reviews": 59,
+     "priceKRW": 209091,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/3SWK/O7Bf4oxzVD.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/4730610"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/vl0Q/YHOdTkkyLt.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/3595735"
     },
     {
      "name": "엘라포니시 풀빌라&호텔",
@@ -1101,15 +1101,6 @@
      "url": "https://accommodation.myrealtrip.com/union/products/3595662"
     },
     {
-     "name": "한화리조트 경주",
-     "rating": 4.1,
-     "reviews": 264,
-     "priceKRW": 255455,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/13/ZgO5/Eyo9WlSLLS.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1215564"
-    },
-    {
      "name": "코모도호텔 경주",
      "rating": 4.3,
      "reviews": 1040,
@@ -1122,7 +1113,7 @@
      "name": "체스터톤스 경주 더 테라스 호텔\t\t\t\t\t\t\t",
      "rating": 4.3,
      "reviews": 133,
-     "priceKRW": 294435,
+     "priceKRW": 334885,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/08/18/QNss/DdZuuQePLh.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/6329072"
@@ -1135,6 +1126,15 @@
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/yz6W/cY1aqwcUfX.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1231056"
+    },
+    {
+     "name": "한화리조트 경주",
+     "rating": 4.1,
+     "reviews": 264,
+     "priceKRW": 405002,
+     "freeCancel": false,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/13/ZgO5/Eyo9WlSLLS.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1215564"
     }
    ],
    "scanned": 20
@@ -1146,9 +1146,18 @@
      "rating": 4.5,
      "reviews": 132,
      "priceKRW": 38000,
-     "freeCancel": false,
+     "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/nx5o/wM63Gsv2Wo.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1233574"
+    },
+    {
+     "name": "웨스트인호텔",
+     "rating": 4.3,
+     "reviews": 227,
+     "priceKRW": 87134,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/KFNU/WVPyCTGhP6.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1497761"
     },
     {
      "name": "아리아 펜션 리조트",
@@ -1162,9 +1171,9 @@
     {
      "name": "여수 퍼스트시티호텔",
      "rating": 4.6,
-     "reviews": 120,
+     "reviews": 121,
      "priceKRW": 132565,
-     "freeCancel": true,
+     "freeCancel": false,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/07/31/qEQt/1MHDNClATG.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/4580705"
     },
@@ -1178,43 +1187,34 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1279468"
     },
     {
+     "name": "여수 디오션 리조트",
+     "rating": 4.2,
+     "reviews": 170,
+     "priceKRW": 158523,
+     "freeCancel": false,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/02/12/R8GG/zPKYV9OsLl.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/5725491"
+    },
+    {
      "name": "여수 오션힐 호텔",
      "rating": 4.6,
-     "reviews": 224,
+     "reviews": 226,
      "priceKRW": 203669,
      "freeCancel": false,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/08/02/vppY/psuSNQSaPR.png?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/5709890"
     },
     {
-     "name": "호텔 헤이븐",
-     "rating": 4.4,
-     "reviews": 1063,
-     "priceKRW": 218554,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/02/11/eeev/ZJoD0WBTsY.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/5728533"
-    },
-    {
      "name": "키웨스트 리조트",
      "rating": 4.5,
      "reviews": 84,
-     "priceKRW": 227273,
+     "priceKRW": 209091,
      "freeCancel": false,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/W0Cu/YgwBnuIm9t.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1478123"
-    },
-    {
-     "name": "여수 라마다 프라자 호텔",
-     "rating": 4.2,
-     "reviews": 1076,
-     "priceKRW": 241819,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/08/13/J3aK/YvyQOYlUpY.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2680378"
     }
    ],
-   "scanned": 20
+   "scanned": 21
   },
   "xmas:incheon": {
    "picked": [
@@ -1231,24 +1231,15 @@
      "name": "인천공항호텔",
      "rating": 4.1,
      "reviews": 1001,
-     "priceKRW": 100000,
+     "priceKRW": 86006,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/96XE/ZsYRqaD1TH.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1140272"
     },
     {
-     "name": "오션 솔레뷰 호텔",
-     "rating": 4.2,
-     "reviews": 428,
-     "priceKRW": 104639,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/12/ERZf/NQD5xInyj4.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1539671"
-    },
-    {
      "name": "호텔시애틀 인천공항점",
      "rating": 4.2,
-     "reviews": 819,
+     "reviews": 820,
      "priceKRW": 116364,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/9mmK/yuIumiImu9.jpg?width=720",
@@ -1273,22 +1264,31 @@
      "url": "https://accommodation.myrealtrip.com/union/products/3191184"
     },
     {
+     "name": "하운드 호텔 인천공항",
+     "rating": 4.4,
+     "reviews": 415,
+     "priceKRW": 163637,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/8Uf1/UfZIvGgdAr.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1672083"
+    },
+    {
      "name": "영종도 에어스카이 호텔",
      "rating": 4.4,
      "reviews": 1048,
-     "priceKRW": 154891,
+     "priceKRW": 163836,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/04/27/MZgY/T95isX9WKP.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1534389"
     },
     {
-     "name": "하운드 호텔 인천공항",
-     "rating": 4.4,
-     "reviews": 414,
-     "priceKRW": 163637,
+     "name": "파크 마린 호텔",
+     "rating": 4.1,
+     "reviews": 295,
+     "priceKRW": 171819,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/8Uf1/UfZIvGgdAr.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1672083"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/26/DQZD/WaX7wsnwpg.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1364225"
     }
    ],
    "scanned": 26
@@ -1296,9 +1296,18 @@
   "nye:seoul": {
    "picked": [
     {
+     "name": "토요코인 서울영등포",
+     "rating": 4.5,
+     "reviews": 1729,
+     "priceKRW": 136456,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/C2od/Y3ETb7Fxaj.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1485138"
+    },
+    {
      "name": "로얄스퀘어호텔서울",
      "rating": 4.4,
-     "reviews": 1027,
+     "reviews": 1028,
      "priceKRW": 190936,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/06/yZda/9gTZ27IbhW.jpg?width=720",
@@ -1308,7 +1317,7 @@
      "name": "더 리센츠 동대문 호텔",
      "rating": 4.2,
      "reviews": 581,
-     "priceKRW": 215531,
+     "priceKRW": 221005,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2023/12/27/pLCC/6Vre6hdpOs.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/2729844"
@@ -1334,44 +1343,44 @@
     {
      "name": "호텔 페토 삼성점",
      "rating": 4.4,
-     "reviews": 1012,
-     "priceKRW": 250000,
+     "reviews": 1014,
+     "priceKRW": 257946,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/12/12/xsJb/a8zP91YsJ3.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1250874"
     },
     {
-     "name": "신라스테이 마포",
-     "rating": 4.3,
-     "reviews": 1276,
-     "priceKRW": 267374,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2023/12/15/vCaC/ibJxYpX2lX.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2680790"
-    },
-    {
      "name": "롯데시티호텔 김포공항",
      "rating": 4.6,
-     "reviews": 2323,
+     "reviews": 2326,
      "priceKRW": 270522,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/08/03/FQwg/Z2lJAEcUko.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/2680706"
     },
     {
-     "name": "호텔 인 나인 강남",
+     "name": "신라스테이 마포",
      "rating": 4.3,
-     "reviews": 1014,
-     "priceKRW": 273474,
+     "reviews": 1278,
+     "priceKRW": 271450,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/27/NSqq/jo9hhwWPUG.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2799801"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2023/12/15/vCaC/ibJxYpX2lX.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/2680790"
     }
    ],
-   "scanned": 26
+   "scanned": 27
   },
   "nye:busan": {
    "picked": [
+    {
+     "name": "부산 명지 씨엘오션호텔",
+     "rating": 4.5,
+     "reviews": 138,
+     "priceKRW": 70803,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/07/31/Tebe/20GDa7Wxgh.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/4580688"
+    },
     {
      "name": "호텔 공감공간 부산역점",
      "rating": 4.3,
@@ -1384,20 +1393,11 @@
     {
      "name": "더 웨스턴 부산 호텔 바이 스테이네오",
      "rating": 4.2,
-     "reviews": 74,
+     "reviews": 75,
      "priceKRW": 90047,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/08/29/HIaV/JmcTXZ1VQW.png?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/4838322"
-    },
-    {
-     "name": "에어스카이관광호텔",
-     "rating": 4.5,
-     "reviews": 836,
-     "priceKRW": 98978,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/nEqA/6ZVl5hAYT5.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1406995"
     },
     {
      "name": "호텔 프리마",
@@ -1407,6 +1407,15 @@
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/06/05/jqru/dI6mzbvQoJ.JPG?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/4603017"
+    },
+    {
+     "name": "그리핀베이호텔",
+     "rating": 4,
+     "reviews": 417,
+     "priceKRW": 117811,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/12/MmMQ/YAdSZyyMaS.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1589759"
     },
     {
      "name": "부산역 시티호텔",
@@ -1427,37 +1436,19 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1644076"
     },
     {
-     "name": "부산 커넥트 오션 호텔",
+     "name": "크라운 하버 호텔 부산",
      "rating": 4.3,
-     "reviews": 110,
-     "priceKRW": 139791,
+     "reviews": 1043,
+     "priceKRW": 145490,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/hZlF/BdpstaYk1z.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1647831"
-    },
-    {
-     "name": "노스하버호텔",
-     "rating": 4.1,
-     "reviews": 102,
-     "priceKRW": 167273,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/07/31/czYv/2bdremFOmq.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2832885"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/12/10/1oQ2/tFBpT5Nm1P.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1223788"
     }
    ],
-   "scanned": 25
+   "scanned": 24
   },
   "nye:jeju": {
    "picked": [
-    {
-     "name": "제주 그레이스 호텔",
-     "rating": 4.3,
-     "reviews": 349,
-     "priceKRW": 30501,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/07/04/2u2C/4OqE0zodJL.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2680463"
-    },
     {
      "name": "호텔 G",
      "rating": 4,
@@ -1477,22 +1468,13 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1538854"
     },
     {
-     "name": "유어스 호텔",
-     "rating": 4.3,
-     "reviews": 602,
+     "name": "로긴 호텔",
+     "rating": 4.4,
+     "reviews": 238,
      "priceKRW": 45455,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/085D/t1TGBGxCbp.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1271086"
-    },
-    {
-     "name": "호텔 골든데이지 서귀포오션",
-     "rating": 4.3,
-     "reviews": 531,
-     "priceKRW": 51663,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/01/26/o7JV/kv1oYUHLXC.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2775404"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/06/21/MNZn/0c10TKL3Eg.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1230629"
     },
     {
      "name": "뉴제주호텔",
@@ -1504,25 +1486,43 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1590200"
     },
     {
-     "name": "라온 호텔 & 리조트",
-     "rating": 4,
-     "reviews": 360,
-     "priceKRW": 57606,
+     "name": "코쿤 호텔",
+     "rating": 4.2,
+     "reviews": 113,
+     "priceKRW": 56242,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/aYUi/zIltTrj0fB.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1195367"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/FlbM/iOFHdhWYHZ.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1411753"
     },
     {
-     "name": "스타즈 호텔 헤리티지",
-     "rating": 4,
-     "reviews": 1095,
-     "priceKRW": 69902,
+     "name": "리치호텔",
+     "rating": 4.2,
+     "reviews": 191,
+     "priceKRW": 62547,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/12/pFM3/thugXGZ2cK.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1238467"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/4wmQ/cRtjydV094.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1243969"
+    },
+    {
+     "name": "제주팔레스관광호텔",
+     "rating": 4,
+     "reviews": 413,
+     "priceKRW": 72728,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/cByn/iebPXpWQkW.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1235385"
+    },
+    {
+     "name": "신신호텔 제주공항",
+     "rating": 4,
+     "reviews": 468,
+     "priceKRW": 76191,
+     "freeCancel": false,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/mMwL/e5sQHG2agi.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1426076"
     }
    ],
-   "scanned": 27
+   "scanned": 29
   },
   "nye:gangneung": {
    "picked": [
@@ -1538,8 +1538,8 @@
     {
      "name": "SL호텔 강릉",
      "rating": 4,
-     "reviews": 695,
-     "priceKRW": 256442,
+     "reviews": 696,
+     "priceKRW": 231437,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/24/yX9l/IvQepqQtNx.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/5889849"
@@ -1554,27 +1554,27 @@
      "url": "https://accommodation.myrealtrip.com/union/products/4580683"
     },
     {
-     "name": "호텔위더스 정동진",
-     "rating": 4.3,
-     "reviews": 170,
-     "priceKRW": 359091,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/13/ek0S/Ad0wElg6J2.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/7304635"
-    },
-    {
      "name": "강릉 컨피네스 오션 스위트 호텔",
      "rating": 4.5,
      "reviews": 535,
-     "priceKRW": 423859,
+     "priceKRW": 363322,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/07/20/Obw0/vyqZuGPTGj.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/2706906"
     },
     {
+     "name": "호텔위더스 정동진",
+     "rating": 4.3,
+     "reviews": 170,
+     "priceKRW": 383666,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/13/ek0S/Ad0wElg6J2.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/7304635"
+    },
+    {
      "name": "세인트존스호텔",
      "rating": 4.3,
-     "reviews": 2052,
+     "reviews": 2054,
      "priceKRW": 430000,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/27/PjYO/nKLW5B5lig.jpg?width=720",
@@ -1583,7 +1583,7 @@
     {
      "name": "호텔 탑스텐 강릉",
      "rating": 4.3,
-     "reviews": 1159,
+     "reviews": 1160,
      "priceKRW": 453637,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/03/04/1spP/r6vhOhmY6G.jpg?width=720",
@@ -1592,14 +1592,14 @@
     {
      "name": "★최저가보장★ 스카이베이호텔 경포",
      "rating": 4.4,
-     "reviews": 1604,
+     "reviews": 1606,
      "priceKRW": 495000,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/22/ig1R/b39QV1kkEh.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/7452845"
     }
    ],
-   "scanned": 20
+   "scanned": 21
   },
   "nye:sokcho": {
    "picked": [
@@ -1660,20 +1660,20 @@
     {
      "name": "썬라이즈 호텔",
      "rating": 4.1,
-     "reviews": 1070,
+     "reviews": 1071,
      "priceKRW": 230910,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/01/09/x7Eq/raTbmjxMsa.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/2681581"
     },
     {
-     "name": "스파 펜션 바쏘",
-     "rating": 4.1,
-     "reviews": 57,
-     "priceKRW": 234852,
+     "name": "속초아이파크스위트호텔 앤 리조트",
+     "rating": 4,
+     "reviews": 1153,
+     "priceKRW": 262684,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/JvRK/g1Ygdi0Jk7.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1233494"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/07/22/dj2U/pCFplU7c90.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/2682024"
     }
    ],
    "scanned": 25
@@ -1699,15 +1699,6 @@
      "url": "https://accommodation.myrealtrip.com/union/products/5895202"
     },
     {
-     "name": "호텔 오푸스",
-     "rating": 4.3,
-     "reviews": 57,
-     "priceKRW": 120719,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/3SWK/O7Bf4oxzVD.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/4730610"
-    },
-    {
      "name": "그리듯 호텔",
      "rating": 4.4,
      "reviews": 74,
@@ -1724,6 +1715,15 @@
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/yz6W/cY1aqwcUfX.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1231056"
+    },
+    {
+     "name": "에이치에비뉴호텔 경주",
+     "rating": 4.2,
+     "reviews": 59,
+     "priceKRW": 184284,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/vl0Q/YHOdTkkyLt.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/3595735"
     },
     {
      "name": "체스터톤스 경주 더 테라스 호텔\t\t\t\t\t\t\t",
@@ -1753,7 +1753,7 @@
      "url": "https://accommodation.myrealtrip.com/union/products/2792712"
     }
    ],
-   "scanned": 30
+   "scanned": 29
   },
   "nye:yeosu": {
    "picked": [
@@ -1769,7 +1769,7 @@
     {
      "name": "여수 퍼스트시티호텔",
      "rating": 4.6,
-     "reviews": 120,
+     "reviews": 121,
      "priceKRW": 93576,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/07/31/qEQt/1MHDNClATG.jpg?width=720",
@@ -1783,6 +1783,24 @@
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/9D33/CiLfAfr3nN.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1279468"
+    },
+    {
+     "name": "베이원 파크",
+     "rating": 4.2,
+     "reviews": 134,
+     "priceKRW": 106364,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/B0im/Ca4SQMsbab.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1564165"
+    },
+    {
+     "name": "웨스트인호텔",
+     "rating": 4.3,
+     "reviews": 227,
+     "priceKRW": 119980,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/KFNU/WVPyCTGhP6.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1497761"
     },
     {
      "name": "아리아 펜션 리조트",
@@ -1810,30 +1828,21 @@
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/02/12/R8GG/zPKYV9OsLl.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/5725491"
-    },
-    {
-     "name": "여수 오션힐 호텔",
-     "rating": 4.6,
-     "reviews": 224,
-     "priceKRW": 149039,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/08/02/vppY/psuSNQSaPR.png?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/5709890"
-    },
-    {
-     "name": "호텔 헤이븐",
-     "rating": 4.4,
-     "reviews": 1063,
-     "priceKRW": 183344,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/02/11/eeev/ZJoD0WBTsY.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/5728533"
     }
    ],
-   "scanned": 26
+   "scanned": 28
   },
   "nye:incheon": {
    "picked": [
+    {
+     "name": "DK 호텔",
+     "rating": 4,
+     "reviews": 51,
+     "priceKRW": 70698,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/27/0A9N/9dlHunQp9Z.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/3650908"
+    },
     {
      "name": "인천공항호텔",
      "rating": 4.1,
@@ -1846,7 +1855,7 @@
     {
      "name": "호텔시애틀 인천공항점",
      "rating": 4.2,
-     "reviews": 819,
+     "reviews": 820,
      "priceKRW": 94079,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/9mmK/yuIumiImu9.jpg?width=720",
@@ -1864,20 +1873,11 @@
     {
      "name": "하운드 호텔 인천공항",
      "rating": 4.4,
-     "reviews": 414,
+     "reviews": 415,
      "priceKRW": 116917,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/8Uf1/UfZIvGgdAr.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1672083"
-    },
-    {
-     "name": "호텔원티드",
-     "rating": 4.4,
-     "reviews": 183,
-     "priceKRW": 118182,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/06/20/91k2/4S5gJQXWRR.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1401269"
     },
     {
      "name": "하버파크 호텔",
@@ -1898,23 +1898,32 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1534389"
     },
     {
-     "name": "송도 센트럴파크 호텔",
+     "name": "호텔 월미도",
      "rating": 4.3,
-     "reviews": 1095,
-     "priceKRW": 148370,
+     "reviews": 149,
+     "priceKRW": 145455,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/01/26/ddk2/yFIFyHWeQQ.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2803791"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/04/22/r3Dv/3BOCeYDMvm.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/3191184"
     }
    ],
-   "scanned": 25
+   "scanned": 26
   },
   "weekend:seoul": {
    "picked": [
     {
+     "name": "토요코인 서울영등포",
+     "rating": 4.5,
+     "reviews": 1729,
+     "priceKRW": 131401,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/C2od/Y3ETb7Fxaj.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1485138"
+    },
+    {
      "name": "로얄스퀘어호텔서울",
      "rating": 4.4,
-     "reviews": 1027,
+     "reviews": 1028,
      "priceKRW": 189976,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/06/yZda/9gTZ27IbhW.jpg?width=720",
@@ -1924,7 +1933,7 @@
      "name": "롯데시티호텔 구로",
      "rating": 4.6,
      "reviews": 1465,
-     "priceKRW": 197818,
+     "priceKRW": 207838,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/08/02/JImU/BlxcWgyPie.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/2680717"
@@ -1933,7 +1942,7 @@
      "name": "더 리센츠 동대문 호텔",
      "rating": 4.2,
      "reviews": 581,
-     "priceKRW": 215531,
+     "priceKRW": 224581,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2023/12/27/pLCC/6Vre6hdpOs.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/2729844"
@@ -1941,7 +1950,7 @@
     {
      "name": "롯데시티호텔 김포공항",
      "rating": 4.6,
-     "reviews": 2323,
+     "reviews": 2326,
      "priceKRW": 225955,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/08/03/FQwg/Z2lJAEcUko.jpg?width=720",
@@ -1968,23 +1977,14 @@
     {
      "name": "호텔 페토 삼성점",
      "rating": 4.4,
-     "reviews": 1012,
+     "reviews": 1014,
      "priceKRW": 270000,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/12/12/xsJb/a8zP91YsJ3.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1250874"
-    },
-    {
-     "name": "호텔 인 나인 강남",
-     "rating": 4.3,
-     "reviews": 1014,
-     "priceKRW": 273474,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/27/NSqq/jo9hhwWPUG.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2799801"
     }
    ],
-   "scanned": 29
+   "scanned": 30
   },
   "weekend:busan": {
    "picked": [
@@ -2000,11 +2000,20 @@
     {
      "name": "더 웨스턴 부산 호텔 바이 스테이네오",
      "rating": 4.2,
-     "reviews": 74,
+     "reviews": 75,
      "priceKRW": 90284,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/08/29/HIaV/JmcTXZ1VQW.png?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/4838322"
+    },
+    {
+     "name": "그리핀베이호텔",
+     "rating": 4,
+     "reviews": 417,
+     "priceKRW": 118128,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/12/MmMQ/YAdSZyyMaS.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1589759"
     },
     {
      "name": "호텔 프리마",
@@ -2019,19 +2028,19 @@
      "name": "MGM 호텔 부산",
      "rating": 4.2,
      "reviews": 73,
-     "priceKRW": 129091,
+     "priceKRW": 124546,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/vv69/3DSgwbTOKq.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1278419"
     },
     {
-     "name": "더블유 레지던스 호텔 센텀시티",
-     "rating": 4.2,
-     "reviews": 158,
-     "priceKRW": 144023,
+     "name": "센텀 프리미어 호텔",
+     "rating": 4.3,
+     "reviews": 428,
+     "priceKRW": 137522,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/02/17/UgVH/Qr6BBrUQU4.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/3923514"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/5wPx/LBIJ4bSsuM.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/3577664"
     },
     {
      "name": "크라운 하버 호텔 부산",
@@ -2041,15 +2050,6 @@
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/12/10/1oQ2/tFBpT5Nm1P.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1223788"
-    },
-    {
-     "name": "해운대 블루스토리호텔",
-     "rating": 4.3,
-     "reviews": 293,
-     "priceKRW": 149429,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/06/10/3gfh/8oEKBaFTeG.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2680651"
     },
     {
      "name": "부산역 시티호텔",
@@ -2066,15 +2066,6 @@
   "weekend:jeju": {
    "picked": [
     {
-     "name": "제주 그레이스 호텔",
-     "rating": 4.3,
-     "reviews": 349,
-     "priceKRW": 30501,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/07/04/2u2C/4OqE0zodJL.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2680463"
-    },
-    {
      "name": "호텔 G",
      "rating": 4,
      "reviews": 229,
@@ -2084,22 +2075,22 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1316697"
     },
     {
-     "name": "호텔 케니 모슬포",
-     "rating": 4.4,
-     "reviews": 201,
-     "priceKRW": 35637,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/06/21/dtq9/isZqOOdAHG.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2886052"
-    },
-    {
      "name": "제주호텔더엠",
      "rating": 4.2,
      "reviews": 877,
-     "priceKRW": 39302,
+     "priceKRW": 36364,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/V53V/0jgwp4nn3z.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1538854"
+    },
+    {
+     "name": "케니 스테이 제주 서귀포 - 호텔 케니",
+     "rating": 4.2,
+     "reviews": 686,
+     "priceKRW": 40562,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/26/reJR/YprLMxlUDB.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1341580"
     },
     {
      "name": "신신호텔 제주공항",
@@ -2111,13 +2102,13 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1426076"
     },
     {
-     "name": "티라호텔",
-     "rating": 4.5,
-     "reviews": 67,
-     "priceKRW": 44939,
+     "name": "로긴 호텔",
+     "rating": 4.4,
+     "reviews": 238,
+     "priceKRW": 48740,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/eSWq/EBDBEN9H0g.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1300330"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/06/21/MNZn/0c10TKL3Eg.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1230629"
     },
     {
      "name": "뉴제주호텔",
@@ -2136,12 +2127,30 @@
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/11/12/7Qga/ODaYVOVraw.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1266236"
+    },
+    {
+     "name": "샐리스 제주 호텔",
+     "rating": 4.2,
+     "reviews": 369,
+     "priceKRW": 66465,
+     "freeCancel": false,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/05/22/TACO/ncIMQyedKL.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/3138197"
     }
    ],
-   "scanned": 28
+   "scanned": 26
   },
   "weekend:gangneung": {
    "picked": [
+    {
+     "name": "호텔위더스 정동진",
+     "rating": 4.3,
+     "reviews": 170,
+     "priceKRW": 155419,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/13/ek0S/Ad0wElg6J2.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/7304635"
+    },
     {
      "name": "더 홍씨호텔 강릉",
      "rating": 4.5,
@@ -2161,18 +2170,9 @@
      "url": "https://accommodation.myrealtrip.com/union/products/4580683"
     },
     {
-     "name": "호텔위더스 정동진",
-     "rating": 4.3,
-     "reviews": 170,
-     "priceKRW": 165796,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/13/ek0S/Ad0wElg6J2.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/7304635"
-    },
-    {
      "name": "SL호텔 강릉",
      "rating": 4,
-     "reviews": 695,
+     "reviews": 696,
      "priceKRW": 183173,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/24/yX9l/IvQepqQtNx.jpg?width=720",
@@ -2181,11 +2181,20 @@
     {
      "name": "호텔 탑스텐 강릉",
      "rating": 4.3,
-     "reviews": 1159,
+     "reviews": 1160,
      "priceKRW": 238952,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/03/04/1spP/r6vhOhmY6G.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/4249417"
+    },
+    {
+     "name": "강릉 컨피네스 오션 스위트 호텔",
+     "rating": 4.5,
+     "reviews": 535,
+     "priceKRW": 279783,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/07/20/Obw0/vyqZuGPTGj.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/2706906"
     },
     {
      "name": "정동진 썬크루즈",
@@ -2197,18 +2206,9 @@
      "url": "https://accommodation.myrealtrip.com/union/products/4058021"
     },
     {
-     "name": "강릉 컨피네스 오션 스위트 호텔",
-     "rating": 4.5,
-     "reviews": 535,
-     "priceKRW": 293617,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/07/20/Obw0/vyqZuGPTGj.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2706906"
-    },
-    {
      "name": "★최저가보장★ 스카이베이호텔 경포",
      "rating": 4.4,
-     "reviews": 1604,
+     "reviews": 1606,
      "priceKRW": 330000,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/22/ig1R/b39QV1kkEh.jpg?width=720",
@@ -2238,6 +2238,15 @@
      "url": "https://accommodation.myrealtrip.com/union/products/7509836"
     },
     {
+     "name": "호텔더블루테라",
+     "rating": 4.1,
+     "reviews": 267,
+     "priceKRW": 109091,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/h7iU/oYoV4kmQIa.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1573292"
+    },
+    {
      "name": "어반스테이 속초해변AB",
      "rating": 4.2,
      "reviews": 59,
@@ -2245,15 +2254,6 @@
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/16/VBcj/o6SKZTrCcE.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/7264093"
-    },
-    {
-     "name": "스파 펜션 바쏘",
-     "rating": 4.1,
-     "reviews": 57,
-     "priceKRW": 117220,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/JvRK/g1Ygdi0Jk7.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1233494"
     },
     {
      "name": "어반스테이 속초 등대해변",
@@ -2283,13 +2283,13 @@
      "url": "https://accommodation.myrealtrip.com/union/products/7523072"
     },
     {
-     "name": "호텔더블루테라",
-     "rating": 4.1,
-     "reviews": 267,
-     "priceKRW": 127273,
+     "name": "씨크루즈호텔",
+     "rating": 4.5,
+     "reviews": 1121,
+     "priceKRW": 128241,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/h7iU/oYoV4kmQIa.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1573292"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/10/kCVD/HQBRp1EhaZ.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/7097824"
     }
    ],
    "scanned": 29
@@ -2309,19 +2309,10 @@
      "name": "그리듯 호텔",
      "rating": 4.4,
      "reviews": 74,
-     "priceKRW": 109091,
+     "priceKRW": 93530,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/qZZ4/DESpuGcPNH.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/3595662"
-    },
-    {
-     "name": "호텔 오푸스",
-     "rating": 4.3,
-     "reviews": 57,
-     "priceKRW": 157031,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/3SWK/O7Bf4oxzVD.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/4730610"
     },
     {
      "name": "엘라포니시 풀빌라&호텔",
@@ -2333,28 +2324,19 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1620734"
     },
     {
-     "name": "더 케이 호텔 경주",
-     "rating": 4,
-     "reviews": 1015,
-     "priceKRW": 202767,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/yz6W/cY1aqwcUfX.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1231056"
-    },
-    {
-     "name": "켄싱턴리조트 경주",
+     "name": "에이치에비뉴호텔 경주",
      "rating": 4.2,
-     "reviews": 228,
-     "priceKRW": 209000,
-     "freeCancel": false,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/04/03/pJgd/9CMYqlhIbF.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2792712"
+     "reviews": 59,
+     "priceKRW": 183740,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/vl0Q/YHOdTkkyLt.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/3595735"
     },
     {
      "name": "코모도호텔 경주",
      "rating": 4.3,
      "reviews": 1040,
-     "priceKRW": 209668,
+     "priceKRW": 207200,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/EiNZ/kvM6AQtCHk.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1181561"
@@ -2363,13 +2345,31 @@
      "name": "체스터톤스 경주 더 테라스 호텔\t\t\t\t\t\t\t",
      "rating": 4.3,
      "reviews": 133,
-     "priceKRW": 220572,
+     "priceKRW": 207597,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/08/18/QNss/DdZuuQePLh.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/6329072"
+    },
+    {
+     "name": "더 케이 호텔 경주",
+     "rating": 4,
+     "reviews": 1015,
+     "priceKRW": 211104,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/yz6W/cY1aqwcUfX.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1231056"
+    },
+    {
+     "name": "켄싱턴리조트 경주",
+     "rating": 4.2,
+     "reviews": 228,
+     "priceKRW": 236273,
+     "freeCancel": false,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/04/03/pJgd/9CMYqlhIbF.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/2792712"
     }
    ],
-   "scanned": 26
+   "scanned": 28
   },
   "weekend:yeosu": {
    "picked": [
@@ -2378,23 +2378,32 @@
      "rating": 4.5,
      "reviews": 132,
      "priceKRW": 38000,
-     "freeCancel": false,
+     "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/nx5o/wM63Gsv2Wo.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1233574"
+    },
+    {
+     "name": "웨스트인호텔",
+     "rating": 4.3,
+     "reviews": 227,
+     "priceKRW": 80315,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/KFNU/WVPyCTGhP6.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1497761"
     },
     {
      "name": "폴로니아 호스텔&게스트하우스",
      "rating": 4.5,
      "reviews": 87,
      "priceKRW": 90910,
-     "freeCancel": true,
+     "freeCancel": false,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/9D33/CiLfAfr3nN.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1279468"
     },
     {
      "name": "여수 퍼스트시티호텔",
      "rating": 4.6,
-     "reviews": 120,
+     "reviews": 121,
      "priceKRW": 100000,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/07/31/qEQt/1MHDNClATG.jpg?width=720",
@@ -2414,14 +2423,14 @@
      "rating": 4.5,
      "reviews": 84,
      "priceKRW": 131819,
-     "freeCancel": true,
+     "freeCancel": false,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/09/W0Cu/YgwBnuIm9t.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1478123"
     },
     {
      "name": "호텔 헤이븐",
      "rating": 4.4,
-     "reviews": 1063,
+     "reviews": 1064,
      "priceKRW": 142496,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/02/11/eeev/ZJoD0WBTsY.jpg?width=720",
@@ -2430,26 +2439,26 @@
     {
      "name": "여수 오션힐 호텔",
      "rating": 4.6,
-     "reviews": 224,
+     "reviews": 226,
      "priceKRW": 142650,
-     "freeCancel": true,
+     "freeCancel": false,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/08/02/vppY/psuSNQSaPR.png?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/5709890"
-    },
-    {
-     "name": "여수 디오션 리조트",
-     "rating": 4.2,
-     "reviews": 170,
-     "priceKRW": 143182,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/02/12/R8GG/zPKYV9OsLl.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/5725491"
     }
    ],
-   "scanned": 28
+   "scanned": 27
   },
   "weekend:incheon": {
    "picked": [
+    {
+     "name": "DK 호텔",
+     "rating": 4,
+     "reviews": 51,
+     "priceKRW": 70000,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/05/27/0A9N/9dlHunQp9Z.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/3650908"
+    },
     {
      "name": "그랑블루 호텔 앤 레지던스",
      "rating": 4.4,
@@ -2458,6 +2467,15 @@
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/pbpL/YQUs5FwIIF.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/3578318"
+    },
+    {
+     "name": "인천공항호텔",
+     "rating": 4.1,
+     "reviews": 1001,
+     "priceKRW": 85515,
+     "freeCancel": true,
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/96XE/ZsYRqaD1TH.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1140272"
     },
     {
      "name": "인천스테이호텔",
@@ -2469,54 +2487,36 @@
      "url": "https://accommodation.myrealtrip.com/union/products/1274511"
     },
     {
-     "name": "인천공항호텔",
-     "rating": 4.1,
-     "reviews": 1001,
+     "name": "호텔시애틀 인천공항점",
+     "rating": 4.2,
+     "reviews": 820,
      "priceKRW": 100000,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/96XE/ZsYRqaD1TH.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1140272"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/9mmK/yuIumiImu9.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1161796"
     },
     {
-     "name": "오션 솔레뷰 호텔",
-     "rating": 4.2,
-     "reviews": 428,
-     "priceKRW": 101933,
+     "name": "하버파크 호텔",
+     "rating": 4.3,
+     "reviews": 1012,
+     "priceKRW": 130789,
      "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/12/ERZf/NQD5xInyj4.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1539671"
-    },
-    {
-     "name": "소래 관광 호텔 카카오",
-     "rating": 4.2,
-     "reviews": 181,
-     "priceKRW": 118182,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/24/FjzY/vPg1SPFTJs.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/1237867"
+     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/06/24/2Gys/1OFaz4W07K.jpg?width=720",
+     "url": "https://accommodation.myrealtrip.com/union/products/1176429"
     },
     {
      "name": "영종도 에어스카이 호텔",
      "rating": 4.4,
      "reviews": 1048,
-     "priceKRW": 137866,
+     "priceKRW": 138182,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/04/27/MZgY/T95isX9WKP.jpg?width=720",
      "url": "https://accommodation.myrealtrip.com/union/products/1534389"
     },
     {
-     "name": "송도 센트럴파크 호텔",
-     "rating": 4.3,
-     "reviews": 1095,
-     "priceKRW": 143048,
-     "freeCancel": true,
-     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/01/26/ddk2/yFIFyHWeQQ.jpg?width=720",
-     "url": "https://accommodation.myrealtrip.com/union/products/2803791"
-    },
-    {
      "name": "하운드 호텔 인천공항",
      "rating": 4.4,
-     "reviews": 414,
+     "reviews": 415,
      "priceKRW": 145455,
      "freeCancel": true,
      "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/15/8Uf1/UfZIvGgdAr.jpg?width=720",
