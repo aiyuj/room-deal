@@ -29,7 +29,7 @@ export function Home({ data }: { data: RoomsData }) {
   return (
     <main>
       <header className="pt-6 pb-3">
-        <h1 className="text-[22px] font-extrabold leading-tight">{preset ? fmtDate(preset.checkIn) : ''} {city?.name} 빈방 최저가</h1>
+        <h1 className="text-[22px] font-extrabold leading-tight">{preset ? fmtDate(preset.checkIn) : ''} {city?.name} 호텔 최저가</h1>
         <p className="mt-1 text-[13px] text-[color:var(--sub)]">지금 예약 가능한 방만 · 평점 4.0↑ · {data.collectedAt} 확인 · 제휴 광고(마이리얼트립)</p>
       </header>
 
@@ -63,7 +63,7 @@ export function Home({ data }: { data: RoomsData }) {
             </button>
           </li>
         ))}
-        {!rooms.length && <li className="card p-4 text-[14px] text-[color:var(--sub)]">이 날짜엔 조건에 맞는 빈방이 안 잡혔어요. 다른 도시나 날짜를 눌러보세요.</li>}
+        {!rooms.length && <li className="card p-4 text-[14px] text-[color:var(--sub)]">이 날짜엔 조건에 맞는 호텔이 안 잡혔어요. 다른 도시나 날짜를 눌러보세요.</li>}
       </ol>
 
       <p className="mt-6 text-[11px] leading-5 text-[color:var(--sub)]">가격은 {data.collectedAt}에 마이리얼트립 공개 검색에서 확인한 2인 1박 기준이고, 예약 화면 가격이 우선해요. 버튼을 누르면 마이리얼트립으로 이동하며 예약 시 제휴 수수료를 받을 수 있어요. 이 서비스는 비교 정보만 제공하고 예약·결제·취소의 당사자가 아니에요.</p>
