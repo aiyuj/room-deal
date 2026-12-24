@@ -7,8 +7,10 @@ import { withAffiliate } from '@/lib/affiliate';
 import { openExternal } from '@/lib/open';
 import { trackClick } from '@/lib/analytics';
 import { markBuyClick, watchReturnAfterBuy } from '@/lib/review';
+import { useLiveRooms } from '@/lib/liveRooms';
 
-export function Home({ data }: { data: RoomsData }) {
+export function Home({ data: bundled }: { data: RoomsData }) {
+  const data = useLiveRooms(bundled); // 저장소 최신 수집본(매일 갱신)로 교체
   const [presets, setPresets] = useState<Preset[]>(data.presets);
   const [pid, setPid] = useState(data.presets[0]?.id ?? '');
   const [cid, setCid] = useState<string>(data.cities[0]?.id ?? 'seoul');
