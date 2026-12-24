@@ -11,7 +11,7 @@ export const CITIES = [
   { id: 'gangneung', name: '강릉', kw: '강릉' },
   { id: 'sokcho', name: '속초', kw: '속초' },
   { id: 'gyeongju', name: '경주', kw: '경주' },
-  { id: 'yeosu', name: '여수', kw: '여수' },
+  { id: 'yeosu', name: '여수', kw: '여수 호텔' },
   { id: 'incheon', name: '인천', kw: '인천 호텔' },
 ];
 export const PAGES = 3;
