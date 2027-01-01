@@ -93,7 +93,8 @@ export async function collect({ cities = CITIES, presets = datePresets(), pages 
     rooms[`${d.id}:${c.id}`] = { picked: pickRooms(rows), scanned: rows.length };
     console.error(`${d.id} ${c.id}: scanned ${rows.length}, picked ${rooms[`${d.id}:${c.id}`].picked.length}`);
   }
-  return { collectedAt: new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10), presets, cities: cities.map(({ id, name }) => ({ id, name })), rooms };
+  // collectedAt: KST "YYYY-MM-DD HH:MM" — 3시간마다 갱신, 화면(liveRooms)은 문자열 비교로 최신 판별
+  return { collectedAt: new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 16).replace('T', ' '), presets, cities: cities.map(({ id, name }) => ({ id, name })), rooms };
 }
 
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split('/').pop())) {
