@@ -30,8 +30,18 @@ describe('수집기', () => {
   });
   it('날짜 프리셋: 지난 날짜 제외, 주말은 다음 토요일', () => {
     const p = datePresets(new Date('2026-12-26T03:00:00Z')); // KST 12/26(토)
-    expect((p as { id: string; checkIn: string; checkOut: string }[]).map((x) => x.id)).toEqual(['nye', 'weekend']);
+    expect((p as { id: string; checkIn: string; checkOut: string }[]).map((x) => x.id)).toEqual(['nye', 'weekend', 'seollal']); // 설 2/6은 42일 뒤
     expect((p as { id: string; checkIn: string }[]).find((x) => x.id === "weekend")?.checkIn).toBe('2027-01-02');
     expect((p as { checkOut: string }[])[0].checkOut).toBe('2027-01-01');
+  });
+  it('날짜 프리셋: 새해가 되면 1년 뒤 크리스마스·연말은 빼고, 60일 안 연휴(설)를 넣는다', () => {
+    const p = datePresets(new Date('2027-01-01T01:00:00Z')) as { id: string; label: string; checkIn: string; checkOut: string }[]; // KST 1/1(금)
+    expect(p.map((x) => x.id)).toEqual(['weekend', 'seollal', 'samil']);
+    expect(p.find((x) => x.id === 'seollal')).toMatchObject({ label: '설 연휴 2/6', checkIn: '2027-02-06', checkOut: '2027-02-07' });
+  });
+  it('날짜 프리셋: 크리스마스·연말은 체크인 45일 안일 때만', () => {
+    const ids = (iso: string) => (datePresets(new Date(iso)) as { id: string }[]).map((x) => x.id);
+    expect(ids('2027-11-01T03:00:00Z')).not.toContain('xmas'); // 54일 전
+    expect(ids('2027-11-20T03:00:00Z')).toEqual(expect.arrayContaining(['xmas-eve', 'xmas', 'nye']));
   });
 });
